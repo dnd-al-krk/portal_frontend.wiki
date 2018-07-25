@@ -3,23 +3,23 @@ Welcome to the portAL wiki!
 # Milestones
 
 1. Bootstrap of the project
-    - :white_check_mark: local setup configuration steps
+    - :heavy_check_mark: local setup configuration steps
     - config for production
     - deployment process and tools setup
-    - :white_check_mark: create project dirs and first files
+    - :heavy_check_mark: create project dirs and first files
     - Hello and 404 pages as a result
 1. Users (+ profiles, Characters, DMs)
-    - :white_check_mark: models, REST API and admin for profiles and different roles in the system
-    - :white_check_mark: basic permissions for above API
+    - :heavy_check_mark: models, REST API and admin for profiles and different roles in the system
+    - :heavy_check_mark: basic permissions for above API
     - profile change form in the frontend
     - add login page 
     - add profile setting page
     - create signup page (possibly with Facebook auth)
-    - :white_check_mark: characters (race, class) models, API, permissions and admin
-    - :white_check_mark: DM notes models, API, permissions and admin
+    - :heavy_check_mark: characters (race, class) models, API, permissions and admin
+    - :heavy_check_mark: DM notes models, API, permissions and admin
     - characters add/change in frontend (no DELETE for now!)
     - DM notes for player (create/update) frontend
-    - :white_check_mark: players list API endpoint
+    - :heavy_check_mark: players list API endpoint
     - players list frontend list
     - characters list for player frontend view
 1. Events (+ tables, adventures, game sessions)
