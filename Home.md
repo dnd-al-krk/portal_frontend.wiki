@@ -4,24 +4,24 @@ Welcome to the portAL wiki!
 
 1. Bootstrap of the project
     - :heavy_check_mark: local setup configuration steps
-    - config for production
+    - :heavy_check_mark: config for production
     - deployment process and tools setup
     - :heavy_check_mark: create project dirs and first files
     - Hello and 404 pages as a result
 1. Users (+ profiles, Characters, DMs)
     - :heavy_check_mark: models, REST API and admin for profiles and different roles in the system
     - :heavy_check_mark: basic permissions for above API
-    - profile change form in the frontend
-    - add login page 
-    - add profile setting page
-    - create signup page (possibly with Facebook auth)
+    - :heavy_check_mark: profile change form in the frontend
+    - :heavy_check_mark: add login page 
+    - :heavy_check_mark: add profile setting page
+    - :heavy_check_mark: create signup page (possibly with Facebook auth)
     - :heavy_check_mark: characters (race, class) models, API, permissions and admin
     - :heavy_check_mark: DM notes models, API, permissions and admin
-    - characters add/change in frontend (no DELETE for now!)
+    - :heavy_check_mark: characters add/change in frontend (no DELETE for now!)
     - DM notes for player (create/update) frontend
     - :heavy_check_mark: players list API endpoint
-    - players list frontend list
-    - characters list for player frontend view
+    - :heavy_check_mark: players list frontend list
+    - :heavy_check_mark: characters list for player frontend view
 1. Events (+ tables, adventures, game sessions)
     - add proper models for holding events
     - create admin pages
