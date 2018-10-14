@@ -23,15 +23,15 @@ Welcome to the portAL wiki!
     - :heavy_check_mark: players list frontend list
     - :heavy_check_mark: characters list for player frontend view
 1. Events (+ tables, adventures, game sessions)
-    - add proper models for holding events
-    - create admin pages
-    - add appropriate REST API
-    - add page for game session signup for DMs
-    - add page for game session signup for players
-1. Event signup process
+    - :heavy_check_mark: add proper models for holding events
+    - :heavy_check_mark: create admin pages
+    - :heavy_check_mark: add appropriate REST API
+    - :heavy_check_mark: add page for game session signup for DMs
+    - :heavy_check_mark: add page for game session signup for players
+1. :heavy_check_mark: Event signup process
 1. Event reporting process
 1. Contribution tracker
-1. Session signup edit functionality
+1. :heavy_check_mark: Session signup edit functionality
 
 # Previous worthy notes
 
